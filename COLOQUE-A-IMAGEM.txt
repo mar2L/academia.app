@@ -1,0 +1,1 @@
+Coloque sua imagem de fundo dentro da pasta public e nomeie exatamente como fundo-academia.jpg. Ela aparecerá automaticamente na tela de login. Mantenha o arquivo .env original na pasta principal do projeto para preservar a conexão com o Supabase.
